@@ -1,0 +1,24 @@
+[package]
+name = "mimicwright"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Show a robot arm a task once with your hand"
+
+[dependencies]
+eframe = { version = "0.37.0", default-features = false, features = ["accesskit", "glow", "wayland", "x11"] }
+mimicwright-core = { path = "../core" }
+mimicwright-shop = { path = "../shop" }
+mimicwright-sight = { path = "../sight" }
+png = "0.18"
+rayon = "1"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Graphics_OpenGL", "Win32_System_LibraryLoader", "Win32_UI_WindowsAndMessaging"] }
+
+[lints]
+workspace = true
