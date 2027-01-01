@@ -6,6 +6,12 @@ Show a robot arm a task once, with your hand. It works out the steps and does it
 
 ![The program](media/1-app.png)
 
+## Film
+
+<a href="https://github.com/diellirexhaj/mimicwright/blob/main/media/film-1-show-it-once.mp4"><img src="media/film.jpg" width="720" alt="A white robot arm on a workbench with a mug and a plate, marked as an AI-generated clip, with a play button"></a>
+
+Click the picture to play it. The first four seconds are an AI-generated clip and it says so. There is no real arm. Everything after that comes from the program.
+
 ## What it does
 
 You put a cup on a plate. Mimicwright follows the hand and the things on the bench and splits what happened into steps: reach, grab, lift, move, place, release, retreat. It remembers *the cup goes onto the plate*, not the path through the air. When the things stand elsewhere, it plans a new motion, checks reach, collisions and motor limits, and runs it in a physics simulation with friction and contact.
